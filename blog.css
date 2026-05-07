@@ -1,0 +1,22 @@
+/* Carousel text styling */
+.carousel-caption {
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Section spacing */
+section {
+    padding-top: 40px;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+} 
